@@ -10,7 +10,8 @@ Using Visual Studio Code
 Download the following extensions for VS Code for Java by:
 1. Coding Pack for Java
 2. Java Pack extension
-Details can be found here: https://code.visualstudio.com/docs/java/java-tutorial
+
+Details for the download can be found here: https://code.visualstudio.com/docs/java/java-tutorial
 
 Then following that:
 1. Open the project folder in VS Code
