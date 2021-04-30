@@ -14,10 +14,12 @@ Download the following extensions for VS Code for Java by:
 
 Then following that:
 1. Open the project folder in VS Code
-2. Go to JAVA DEPENDENCIES view, find the Referenced Libraries node and click the + icon
+2. Go to JAVA DEPENDENCIES view, find the Referenced Libraries and click the + icon
+Add all the jars from the lib folder if not already added
 3. Link the location to where the jar files are located
-4. Run the App.Java file.
+4. Configure the classpath for the project. Add the location of the src folder of the project where App.java is.
+5. Run the App.Java file.
 
-If there is an error, you can clean the workspace:
+If there is an error, you can clean the workspace and try again:
  F1 - > clean Java Language Workspace
 
