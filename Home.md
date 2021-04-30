@@ -8,10 +8,9 @@ Ensure the jar files in the lib folder are store in that location: Test-Automati
 
 Using Visual Studio Code
 Download the following extensions for VS Code for Java by:
-1. Coding Pack for Java
-2. Java Pack extension
-
-Details for the download can be found here: https://code.visualstudio.com/docs/java/java-tutorial
+1. Coding Pack for Java -> Details for the download can be found here: https://code.visualstudio.com/docs/java/java-tutorial
+2. Java Pack extension -> Details for the download can be found here: https://code.visualstudio.com/docs/java/java-tutorial
+3. Project Management for Java -> Download here: https://code.visualstudio.com/docs/java/java-project
 
 Then following that:
 1. Open the project folder in VS Code
