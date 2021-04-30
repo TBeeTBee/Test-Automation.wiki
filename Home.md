@@ -18,3 +18,6 @@ Then following that:
 3. Link the location to where the jar files are located
 4. Run the App.Java file.
 
+If there is an error, you can clean the workspace:
+ F1 - > clean Java Language Workspace
+
